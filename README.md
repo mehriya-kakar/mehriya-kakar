@@ -36,21 +36,25 @@ I'm a technology enthusiast focused on web development, AI integration, and work
 **AI Automation**
 - Exploring practical automation solutions for business workflows.
 
-### 🛠️ Skills & Interests
 
-- Web Development
-- AI Integration
-- Workflow Automation
-- Graphic Design
-- Microsoft Office
-- Proposal Writing
-- English–Dari Translation
+<h3 align="center">🛠️ Technologies & Tools</h3>
 
-### 🎯 Current Focus
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,react,wordpress,git,github" />
+</p>
 
-Building stronger development skills, creating useful digital products, and exploring opportunities in technology.
+<h3 align="center">🤖 AI & Automation</h3>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20Tools-Exploring-blueviolet?style=for-the-badge&logo=openai&logoColor=white" />
+</p>
+
+<h3 align="center">💡 Additional Skills</h3>
+
+<p align="center">
+  Web Development • AI Integration • Automation • Graphic Design • Proposal Writing • Translation
+</p>
+
 
 <p align="center">
   <i>"Code. Create. Innovate. Grow."</i>
