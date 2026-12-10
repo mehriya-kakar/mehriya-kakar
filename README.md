@@ -33,29 +33,21 @@ I'm a technology enthusiast focused on web development, AI integration, and work
 **Sky Trip**
 - Team-based travel booking application project.
 
-**AI Automation**
-- Exploring practical automation solutions for business workflows.
 
+### 💻 Technologies & Tools
 
-<h3 align="center">🛠️ Technologies & Tools</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,react,wordpress,git,github" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,react,wordpress,git,github,vscode" />
 </p>
 
-<h3 align="center">🤖 AI & Automation</h3>
+### 🤖 AI & Automation
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Tools-Exploring-blueviolet?style=for-the-badge&logo=openai&logoColor=white" />
+<p align="left">
+  <img src="https://img.shields.io/badge/AI-Integration-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Workflow-Automation-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Prompt-Engineering-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-Tools-black?style=for-the-badge" />
 </p>
-
-<h3 align="center">💡 Additional Skills</h3>
-
-<p align="center">
-  Web Development • AI Integration • Automation • Graphic Design • Proposal Writing • Translation
-</p>
-
-
-<p align="center">
+>
   <i>"Code. Create. Innovate. Grow."</i>
 </p>
